@@ -3,6 +3,17 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "media_id": "18410885314207344",
+      "product_number": 996,
+      "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a796a43346f72506f47",
+      "name": "996. 스포리안 스마트 터치 겨울 기모 스포츠 방한 장갑",
+      "published_at": "2026-12-17T09:50:39Z",
+      "price": "13900원",
+      "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f72b/1ee493e7ff153e4224f634dd221d651046e37c8b9015ec6d3b30d879c05c.jpg",
+      "sharelink_url": "https://link.coupang.com/a/jyjC4orPoG",
+      "mapping_status": "MAPPED"
+    },
+    {
       "media_id": "18045199790847843",
       "product_number": 995,
       "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a7961315a764f467863",

@@ -3,6 +3,17 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "media_id": "18145663093718616",
+      "product_number": 997,
+      "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a796e58336a6c446b69",
+      "name": "997. 붕샤카라카 붕어빵 2구팬, 17.5cm, 1개",
+      "published_at": "2026-12-17T10:12:39Z",
+      "price": "16370원",
+      "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/04/29/9/6/5a58baec-b8f5-40b8-87f0-a2cc1b6aec27.jpg",
+      "sharelink_url": "https://link.coupang.com/a/jynX3jlDki",
+      "mapping_status": "MAPPED"
+    },
+    {
       "media_id": "18410885314207344",
       "product_number": 996,
       "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a796a43346f72506f47",

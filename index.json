@@ -3,6 +3,16 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "media_id": "18105987026409097",
+      "product_number": 1001,
+      "item_id": "manual-43b509a10c81b1742e719425fd90a726",
+      "name": "1001. 메종오브제 시에르 그라데이션 크리스탈 버건디 와인잔 블루 640ml 2개",
+      "published_at": "2026-12-18T00:05:37.131640+00:00",
+      "price": "9800원",
+      "sharelink_url": "https://link.coupang.com/a/jyFuLFOuHI",
+      "mapping_status": "MAPPED"
+    },
+    {
       "media_id": "17958993792344899",
       "product_number": 1000,
       "item_id": "manual-bf740df5a5b0a46f2ef18d4fb6f65833",

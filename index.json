@@ -3,6 +3,16 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a795762544b446d4371",
+      "media_id": "18102359312677976",
+      "name": "1005. 코코도르 디퓨저 8종",
+      "price": "13200원",
+      "product_number": 1005,
+      "published_at": "2026-12-19T12:58:52Z",
+      "sharelink_url": "https://link.coupang.com/a/jyWbTKDmCq",
+      "mapping_status": "MAPPED"
+    },
+    {
       "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a795251676c55517969",
       "media_id": "18224896372348426",
       "name": "1004. 버츠비 모이스춰 라이징 립밤 핑크 그레이프후르츠 4.25g 3개",

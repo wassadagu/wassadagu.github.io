@@ -3,6 +3,16 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a43464e395a4f514361",
+      "media_id": "18135245270490500",
+      "name": "1011. 온더프 남자 겨울 방한 목토시 넥워머 1+1",
+      "price": "5900원",
+      "product_number": 1011,
+      "published_at": "2026-12-20T10:57:15Z",
+      "sharelink_url": "https://link.coupang.com/a/jCFN9ZOQCa",
+      "mapping_status": "MAPPED"
+    },
+    {
       "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a434277533350573469",
       "media_id": "18101532971697902",
       "name": "1010. 햇반 통단팥죽 420g 6개",

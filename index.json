@@ -3,6 +3,16 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a45354e434151633541",
+      "media_id": "18458302228131428",
+      "name": "1013. 메종드아야 크리스마스 선물 포장 풀세트",
+      "price": "11800원",
+      "product_number": 1013,
+      "published_at": "2026-12-21T11:04:30Z",
+      "sharelink_url": "https://link.coupang.com/a/jE5NCAQc5A",
+      "mapping_status": "MAPPED"
+    },
+    {
       "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a45637056576139726f",
       "media_id": "18381182404215129",
       "name": "1012. 디심플 크리스마스 성인 산타 모자 레드 10개 세트",

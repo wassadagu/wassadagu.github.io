@@ -3,6 +3,17 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/rimiu6xz/7563e6b0011b4bea85812af3a5e710f3.jpg",
+      "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a464d4a6b7277776877",
+      "media_id": "18119217667862035",
+      "name": "1014. 파티해 크리스마스 파티접시 산타 18cm 20p+파티컵 20p",
+      "price": "12040원",
+      "product_number": 1014,
+      "published_at": "2026-12-22T11:58:25Z",
+      "sharelink_url": "https://link.coupang.com/a/jFMJkrwwhw",
+      "mapping_status": "MAPPED"
+    },
+    {
       "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2022/11/28/11/4/ecf1f2d7-1bf0-4f73-81f1-984cbc8691b1.jpg",
       "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a46566c465778333759",
       "media_id": "18238184965322159",

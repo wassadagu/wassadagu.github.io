@@ -3,6 +3,17 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/99465659930882-13542e74-632f-4bfd-9f38-da6953f452f7.jpg",
+      "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a473157524e46523453",
+      "media_id": "18678374485032189",
+      "name": "1016. 포포팬시 프리미엄 특별한 입체 크리스마스 카드 8종 세트",
+      "price": "9900원",
+      "product_number": 1016,
+      "published_at": "2026-12-24T09:58:23Z",
+      "sharelink_url": "https://link.coupang.com/a/jG1WRNFR4S",
+      "mapping_status": "MAPPED"
+    },
+    {
       "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/rimiu6xz/7563e6b0011b4bea85812af3a5e710f3.jpg",
       "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a464d4a6b7277776877",
       "media_id": "18119217667862035",

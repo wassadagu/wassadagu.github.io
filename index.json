@@ -3,6 +3,16 @@
   "description": "가격과 상품 정보를 확인하고 마음에 드는 상품을 만나보세요.",
   "items": [
     {
+      "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a794e414a624c704961",
+      "media_id": "18115067144363838",
+      "name": "1019. 2027 탁상달력 오피스 스케줄러 음력달력",
+      "price": "5000원",
+      "product_number": 1019,
+      "published_at": "2026-12-30T09:57:00Z",
+      "sharelink_url": "https://link.coupang.com/a/jyNAJbLpIa",
+      "mapping_status": "MAPPED"
+    },
+    {
       "item_id": "manual-68747470733a2f2f6c696e6b2e636f7570616e672e636f6d2f612f6a4b6d624f544a556e51",
       "media_id": "18657792016001894",
       "name": "1018. 허그윈터 20m 최장길이 외풍차단 문풍지 화이트 1개",
